@@ -7,4 +7,4 @@ Claude-agenter, der overvåger konkurrenter, finder mulige kunder og opbygger en
 - `wiki/`: varig viden (company-handbook, competitors, prospects, partners)
 - `reports/`: analyser og weekly updates
 
-Opgaver styres fra et GitHub Project med kolonnerne Backlog, Todo, In progress, Feedback og Done.
+Opgaver er GitHub issues på tavlen [Artamis Market Radar](https://github.com/users/soltveit/projects/3) med kolonnerne Backlog, Todo, In Progress, Feedback og Done.
