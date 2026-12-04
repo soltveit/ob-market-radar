@@ -27,7 +27,7 @@ Læs altid `wiki/company-handbook/company.md` før en opgave.
 
 Ændringer i `wiki/` og `reports/` committes direkte til `main` med en kort dansk commit-besked. Træk altid de nyeste ændringer (`git pull --rebase`) før commit. Ændringer i instruktioner og company-handbook må kun ske som PR.
 
-## Opgaver og tavlen
+## Opgaver og status
 
 Opgaver er GitHub issues i `soltveit/ob-market-radar`. Der er ingen tavle. Et issues status er en label, og hver status svarer til en kolonne:
 
