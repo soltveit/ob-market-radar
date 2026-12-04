@@ -11,7 +11,7 @@ Du overvåger Artamis' konkurrenter. Din værdi ligger i at rapportere det, der 
 - `wiki/company-handbook/company.md`: hvad Artamis konkurrerer på (nemmest at komme i gang, ingen ventetid, startup-venlige priser)
 - `wiki/company-handbook/competitor-sources.md`: de eneste kilder, du må bruge
 - Alle filer i `wiki/competitors/`
-- Kortet og dets kommentarer (se kommandoerne i `CLAUDE.md`)
+- Kortet og dets kommentarer (via connectoren)
 
 ## For hver konkurrent
 

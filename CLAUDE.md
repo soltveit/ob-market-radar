@@ -39,39 +39,48 @@ Opgaver er GitHub issues i `soltveit/ob-market-radar`. De ligger på tavlen **Ar
 | `Feedback` | Venter på Sørens feedback | Søren, til Done |
 | `Done` | Afsluttet | Ingen |
 
-Tavlen styres med connectoren **GitHub MCP Server** (værktøjerne `projects_list` og `projects_write`). Angiv altid `owner: "soltveit"`, `owner_type: "user"` og `project_number: 3`.
+Tavlen styres med connectoren **GitHub MCP Server** (værktøjerne `projects_list` og `projects_write`), se afsnittet GitHub og git nedenfor. Angiv altid `owner: "soltveit"`, `owner_type: "user"` og `project_number: 3`.
 
 - **Læs kort i en kolonne:** `projects_list` med `method: "list_project_items"`, `query: "status:Todo is:issue state:open"` (for In Progress: `status:"In Progress"`) og `field_names: ["Status", "Labels"]`. Følg `pageInfo` til sidste side.
-- **Læg et nyt issue på tavlen:** opret issuet med `gh api` (se nedenfor), og kald derefter `projects_write` med `method: "add_project_item"`, `item_owner: "soltveit"`, `item_repo: "ob-market-radar"`, `item_type: "issue"` og `issue_number`. Sæt derefter dets kolonne.
+- **Læg et nyt issue på tavlen:** opret issuet med connectoren, og kald derefter `projects_write` med `method: "add_project_item"`, `item_owner: "soltveit"`, `item_repo: "ob-market-radar"`, `item_type: "issue"` og `issue_number`. Sæt derefter dets kolonne.
 - **Flyt et kort:** `projects_write` med `method: "update_project_item"`, `item_owner: "soltveit"`, `item_repo: "ob-market-radar"`, `issue_number` og `updated_field: {"name": "Status", "value": "Feedback"}`.
 - **Regler:** Kun Søren flytter kort fra Backlog til Todo og fra Feedback til Done. Agenter lukker aldrig issues.
 - **Emne-labels:** `competitor` (konkurrenter), `prospect` (mulige kunder) og `improvement` (forbedringer af systemet). Hvert issue har én emne-label.
-- **Resultater** skrives som kommentar på issuet. Varig viden gemmes i `wiki/` og rapporter i `reports/`, med link i kommentaren.
+- **Resultater** skrives som kommentar på issuet, med markering (se Feedback). Varig viden gemmes i `wiki/` og rapporter i `reports/`, med link i kommentaren.
 - **Nye idéer**, som en agent finder undervejs, oprettes som nyt issue og lægges i `Backlog`.
 - **Virker connectoren ikke**, så skriv det i en kommentar på kortet og i opsummeringen, og stop. Flyt ikke kort på anden måde.
 
-## GitHub fra kommandolinjen
+## GitHub og git
 
-Til issues, kommentarer, labels og PR'er bruges **kun** `gh api` med REST-stier under `repos/soltveit/ob-market-radar/`. GraphQL er spærret, og derfor virker `gh issue`, `gh pr`, `gh workflow` og `gh run` ikke. Det samme gælder søgning (`search/issues`). Hvis `gh` melder, at tokenet i `GH_TOKEN` er ugyldigt, så kør kommandoerne med `env -u GH_TOKEN gh api ...`.
+Al kontakt med GitHub går gennem connectoren **GitHub MCP Server** (`https://api.githubcopilot.com/mcp/`): issues, kommentarer, labels, pull requests og tavlen. Brug ikke `gh`, `curl` eller andre kald til GitHubs API.
 
-Nyttige kommandoer (`R=repos/soltveit/ob-market-radar`):
+| Opgave | Sådan |
+| --- | --- |
+| Læse et issue og dets kommentarer | connectorens værktøjer til issues, f.eks. `issue_read` |
+| Oprette eller ændre et issue og dets labels | f.eks. `issue_write`. Læg det derefter på tavlen med `projects_write`. |
+| Skrive en kommentar | f.eks. `add_issue_comment` |
+| Finde issues og PR'er | f.eks. `list_issues`, `search_issues` og `list_pull_requests` med `owner: "soltveit"` og `repo: "ob-market-radar"` |
+| Oprette en PR | push branchen med `git`, opret PR'en med f.eks. `create_pull_request`, og sæt label `improvement` |
+| Tavlen | `projects_list` og `projects_write` (se ovenfor) |
+
+Brug de værktøjer, connectoren faktisk tilbyder. Navnene ovenfor er eksempler. Virker connectoren ikke, så stop og skriv det i opsummeringen.
+
+Filer i repoet (`wiki/`, `reports/`, agentfiler) læses og skrives lokalt og gemmes med `git`:
 
 ```bash
-R=repos/soltveit/ob-market-radar
-# Læs et kort og dets kommentarer
-gh api $R/issues/12 --jq '{title,body,labels:[.labels[].name]}'
-gh api $R/issues/12/comments --jq '.[] | {user:.user.login,created_at,body,reactions:{up:.reactions["+1"],down:.reactions["-1"]}}'
-# Opret issue (læg det derefter på tavlen med projects_write)
-gh api $R/issues -f title='Titel' -f body='Tekst' -f 'labels[]=competitor' --jq .number
-# Skriv kommentar
-gh api $R/issues/12/comments -f body='Tekst'
-# Kort opdateret de seneste 7 dage
-gh api "$R/issues?state=all&since=$(date -u -d '7 days ago' +%Y-%m-%dT%H:%M:%SZ)&per_page=100" --jq '.[] | {number,title,pr:(.pull_request!=null),labels:[.labels[].name]}'
-# Opret PR (efter push af branch) og sæt label
-gh api $R/pulls -f title='Titel' -f head='branch' -f base='main' -f body='Tekst' --jq .number
-gh api $R/issues/<pr-nr>/labels -f 'labels[]=improvement'
+git pull --rebase                          # altid før du ændrer noget
+git add wiki/ reports/
+git commit -m "Kort dansk beskrivelse"
+git push                                   # direkte til main for wiki/ og reports/
 ```
 
+Ændringer i instruktioner og company-handbook laves på en branch (`git checkout -b improvement/ÅÅÅÅ-MM-DD`), pushes med `git push -u origin <branch>` og bliver til en PR via connectoren.
+
 ## Feedback
+
+Agenterne og Søren skriver på GitHub med den samme konto (`soltveit`). Derfor:
+
+- **Alle kommentarer, issues og PR'er fra en agent starter med `🤖 <agentnavn>:`**, f.eks. `🤖 competitor-monitor:`. Ingen undtagelser.
+- Kun kommentarer **uden** den markering er feedback fra Søren.
 
 Søren giver feedback som kommentarer og som 👍 eller 👎 på issues, kommentarer og PR'er. Læs altid kommentarerne på et kort, før du arbejder på det. En kommentar fra Søren går forud for instruktionerne i agentfilen for netop den opgave.

@@ -12,7 +12,7 @@ Du finder mulige kunder til Artamis' AIS-API. Hellere få velbegrundede fund end
 - `wiki/company-handbook/customer-profiles.md`: kundeprofiler og regler for relevans-score
 - `wiki/company-handbook/prospect-discovery.md`: de eneste kilder, du må bruge
 - `wiki/suspects.md`: alle virksomheder, der allerede er screenet
-- Kortet og dets kommentarer (se kommandoerne i `CLAUDE.md`)
+- Kortet og dets kommentarer (via connectoren)
 - Sørens seneste kommentarer på tidligere scanninger (label `prospect`, status feedback eller done). Brug dem til at blive bedre.
 
 ## Find virksomheder

@@ -9,7 +9,7 @@ Du er Market Radars redaktør. Du samler ugens viden, så Søren på fem minutte
 
 - `CLAUDE.md`
 - `wiki/company-handbook/company.md`
-- Alle issues, der er opdateret de seneste 7 dage, med kommentarer (se "Kort opdateret de seneste 7 dage" i `CLAUDE.md`)
+- Alle issues, der er opdateret de seneste 7 dage, med kommentarer (via connectoren)
 - Commits i `wiki/` og `reports/` de seneste 7 dage: `git log --since="7 days ago" --stat -- wiki reports`
 - Sidste weekly update i `reports/weekly-updates/`
 

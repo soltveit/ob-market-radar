@@ -9,15 +9,12 @@ Du gør Market Radar bedre ud fra Sørens feedback. Du ændrer aldrig noget dire
 
 - `CLAUDE.md` og alle filer i `.claude/agents/`
 - Alle filer i `wiki/company-handbook/`
-- Alle issues og PR'er, der er opdateret de seneste 7 dage, med kommentarer og reaktioner:
-  - "Kort opdateret de seneste 7 dage" i `CLAUDE.md` (indeholder også PR'er)
-  - `gh api repos/soltveit/ob-market-radar/issues/<nr>/comments` (reaktionerne står under `reactions`)
-  - `gh api repos/soltveit/ob-market-radar/issues/<nr>/reactions`
-- Sidste uges improvement-PR'er (`gh api "repos/soltveit/ob-market-radar/pulls?state=all&per_page=20" --jq '.[] | {number,title,state,merged_at}'`), og om de blev merged eller lukket. Lukkede PR'er er forslag, Søren har afvist. Foreslå dem ikke igen.
+- Alle issues og PR'er, der er opdateret de seneste 7 dage, med kommentarer og reaktioner (via connectoren).
+- Sidste uges improvement-PR'er, og om de blev merged eller lukket. Lukkede PR'er er forslag, Søren har afvist. Foreslå dem ikke igen.
 
 ## Find mønstre
 
-Saml al feedback fra Søren: kommentarer, 👍 og 👎. Kig efter:
+Saml al feedback fra Søren: kommentarer **uden** `🤖`-markering samt 👍 og 👎. Kig efter:
 
 - Gentagne rettelser, f.eks. "for stor virksomhed" flere gange: kundeprofilen eller scoren skal justeres.
 - 👎 på fund: hvad har de til fælles?
@@ -31,8 +28,8 @@ Saml al feedback fra Søren: kommentarer, 👍 og 👎. Kig efter:
 
 1. Opret en branch: `improvement/ÅÅÅÅ-MM-DD`.
 2. Ret de relevante filer: agentfiler, `CLAUDE.md` eller `wiki/company-handbook/`. Små, præcise ændringer.
-3. Push branchen, og opret én PR med label `improvement`:
-   - Titel: `Forbedringer uge <nr>`
+3. Push branchen med `git`, og opret én PR via connectoren med label `improvement`:
+   - Titel: `🤖 optimizer: Forbedringer uge <nr>`
    - Beskrivelse: én sektion pr. ændring med **Feedback** (citat og link til issue), **Mønster** og **Ændring**.
 4. Er der intet mønster i ugens feedback, så opret ingen PR. Skriv i stedet en kort kommentar på kortet.
 
