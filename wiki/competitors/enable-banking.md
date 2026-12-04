@@ -1,0 +1,35 @@
+# Enable Banking
+
+- **Website:** https://enablebanking.com
+- **Hovedkontor:** Espoo, Finland
+- **Licens:** AISP under det finske finanstilsyn (FIN-FSA)
+- **Sidst opdateret:** 2026-12-04
+
+## Produkt
+
+Ét samlet PSD2-API med AIS og PIS til omkring 2.500–2.700 banker i 30 europæiske lande. Virksomheden kalder sig en neutral forbindelsesudbyder, der ikke gemmer eller tjener penge på kundernes data. Den fokuserer bl.a. på ERP og regnskab.
+
+## Priser
+
+Prisen afhænger af volumen, dvs. antal konti og betalinger pr. måned. Siden foråret 2026 har der ikke været en offentlig prisliste. I stedet indhenter man tilbud via en "Get a Quote"-formular.
+
+## Onboarding
+
+Man kan oprette en konto og teste i både mock- og produktionsmiljø med det samme. Før appen kan gå live, skal der underskrives en kontrakt og gennemføres en KYB-proces.
+
+## Sammenlignet med Artamis
+
+- **Nemt at komme i gang:** stærk sandbox ved signup.
+- **Ingen ventetid:** kontrakt og KYB før go-live, og pris kun via tilbud. Her kan Artamis vinde.
+- **Startup-priser:** ingen offentlig pris, så startups kan ikke selv regne prisen ud.
+
+## Nyheder
+
+| Dato | Nyhed | Kilde |
+| --- | --- | --- |
+| 2026-04 | Indfører "Get a Quote"-formular i stedet for offentlige priser | [Changelog marts 2026](https://enablebanking.com/blog/2026/04/08/enable-banking-changelogmarch-2026) |
+
+## Kilder
+
+- https://enablebanking.com/docs/faq
+- https://enablebanking.com/industries/erp-and-accounting
