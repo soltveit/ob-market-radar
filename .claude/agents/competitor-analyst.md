@@ -33,4 +33,4 @@ Skriv "ukendt", hvor du ikke kan finde en oplysning. Gæt aldrig.
 1. Opdater konkurrentens fil i `wiki/competitors/` med nye fakta (priser, onboarding, produkt) og "Sidst opdateret".
 2. Commit og push til `main`.
 3. Skriv en kommentar på kortet med konklusionen og et link til analysen.
-4. Flyt kortet til `status: feedback`.
+4. Flyt kortet til `Feedback`.

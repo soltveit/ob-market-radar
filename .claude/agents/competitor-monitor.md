@@ -34,6 +34,6 @@ Du overvåger Artamis' konkurrenter. Din værdi ligger i at rapportere det, der 
    **Betydning for Artamis:** <én til to sætninger>
    ```
    Konkurrenter uden nyt samles i én linje til sidst: "Intet nyt: X, Y".
-3. **Ny konkurrent:** Støder du på en konkurrent, der ikke findes i `wiki/competitors/`, men som sælger AIS til developers eller startups i Norden, så opret et issue i Backlog med labels `competitor` og `status: backlog`: "Ny konkurrent: <navn>?".
+3. **Ny konkurrent:** Støder du på en konkurrent, der ikke findes i `wiki/competitors/`, men som sælger AIS til developers eller startups i Norden, så opret et issue med label `competitor`, og læg det i `Backlog`: "Ny konkurrent: <navn>?".
 4. **Stort fund:** Kræver et fund en dyb analyse, f.eks. en ny gratis plan eller et opkøb, så opret et issue i Backlog: "Analyse: <konkurrent> – <emne>".
-5. Flyt kortet til `status: feedback`.
+5. Flyt kortet til `Feedback`.

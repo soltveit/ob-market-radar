@@ -27,42 +27,42 @@ Læs altid `wiki/company-handbook/company.md` før en opgave.
 
 Ændringer i `wiki/` og `reports/` committes direkte til `main` med en kort dansk commit-besked. Træk altid de nyeste ændringer (`git pull --rebase`) før commit. Ændringer i instruktioner og company-handbook må kun ske som PR.
 
-## Opgaver og status
+## Opgaver og tavlen
 
-Opgaver er GitHub issues i `soltveit/ob-market-radar`. Der er ingen tavle. Et issues status er en label, og hver status svarer til en kolonne:
+Opgaver er GitHub issues i `soltveit/ob-market-radar`. De ligger på tavlen **Artamis Market Radar** (GitHub Project nr. 3, ejer `soltveit`, type `user`). Tavlens felt `Status` har fem kolonner:
 
-| Kolonne | Label |
-| --- | --- |
-| Backlog | `status: backlog` |
-| Todo | `status: todo` |
-| In progress | `status: in progress` |
-| Feedback | `status: feedback` |
-| Done | `status: done` |
+| Kolonne | Betydning | Hvem flytter videre |
+| --- | --- | --- |
+| `Backlog` | Idéer og forslag, der ikke er besluttet | Søren, til Todo |
+| `Todo` | Godkendte opgaver | `orchestrator`, til In Progress |
+| `In Progress` | En agent arbejder på opgaven | Agenten, til Feedback |
+| `Feedback` | Venter på Sørens feedback | Søren, til Done |
+| `Done` | Afsluttet | Ingen |
 
-- **Flyt et kort** ved at skifte status-label. Fjern den gamle status-label, og tilføj den nye. Et issue har altid præcis én status-label.
-- **Done:** Når Søren sætter `status: done`, lukker han også issuet. Agenter lukker aldrig issues.
+Tavlen styres med connectoren **GitHub MCP Server** (værktøjerne `projects_list` og `projects_write`). Angiv altid `owner: "soltveit"`, `owner_type: "user"` og `project_number: 3`.
+
+- **Læs kort i en kolonne:** `projects_list` med `method: "list_project_items"`, `query: "status:Todo is:issue state:open"` (for In Progress: `status:"In Progress"`) og `field_names: ["Status", "Labels"]`. Følg `pageInfo` til sidste side.
+- **Læg et nyt issue på tavlen:** opret issuet med `gh api` (se nedenfor), og kald derefter `projects_write` med `method: "add_project_item"`, `item_owner: "soltveit"`, `item_repo: "ob-market-radar"`, `item_type: "issue"` og `issue_number`. Sæt derefter dets kolonne.
+- **Flyt et kort:** `projects_write` med `method: "update_project_item"`, `item_owner: "soltveit"`, `item_repo: "ob-market-radar"`, `issue_number` og `updated_field: {"name": "Status", "value": "Feedback"}`.
+- **Regler:** Kun Søren flytter kort fra Backlog til Todo og fra Feedback til Done. Agenter lukker aldrig issues.
 - **Emne-labels:** `competitor` (konkurrenter), `prospect` (mulige kunder) og `improvement` (forbedringer af systemet). Hvert issue har én emne-label.
 - **Resultater** skrives som kommentar på issuet. Varig viden gemmes i `wiki/` og rapporter i `reports/`, med link i kommentaren.
-- **Nye idéer**, som en agent finder undervejs, oprettes som nyt issue med `status: backlog`. Kun Søren flytter kort fra Backlog til Todo og fra Feedback til Done.
+- **Nye idéer**, som en agent finder undervejs, oprettes som nyt issue og lægges i `Backlog`.
+- **Virker connectoren ikke**, så skriv det i en kommentar på kortet og i opsummeringen, og stop. Flyt ikke kort på anden måde.
 
 ## GitHub fra kommandolinjen
 
-Brug **kun** `gh api` med REST-stier under `repos/soltveit/ob-market-radar/`. GraphQL er spærret, og derfor virker `gh issue`, `gh pr`, `gh workflow` og `gh run` ikke. Det samme gælder søgning (`search/issues`). Hvis `gh` melder, at tokenet i `GH_TOKEN` er ugyldigt, så kør kommandoerne med `env -u GH_TOKEN gh api ...`.
+Til issues, kommentarer, labels og PR'er bruges **kun** `gh api` med REST-stier under `repos/soltveit/ob-market-radar/`. GraphQL er spærret, og derfor virker `gh issue`, `gh pr`, `gh workflow` og `gh run` ikke. Det samme gælder søgning (`search/issues`). Hvis `gh` melder, at tokenet i `GH_TOKEN` er ugyldigt, så kør kommandoerne med `env -u GH_TOKEN gh api ...`.
 
 Nyttige kommandoer (`R=repos/soltveit/ob-market-radar`):
 
 ```bash
 R=repos/soltveit/ob-market-radar
-# Kort i Todo, ældste først (pull requests filtreres fra)
-gh api "$R/issues?labels=status:%20todo&state=open&sort=created&direction=asc&per_page=100" --jq '.[] | select(.pull_request|not) | {number,title,labels:[.labels[].name]}'
 # Læs et kort og dets kommentarer
 gh api $R/issues/12 --jq '{title,body,labels:[.labels[].name]}'
 gh api $R/issues/12/comments --jq '.[] | {user:.user.login,created_at,body,reactions:{up:.reactions["+1"],down:.reactions["-1"]}}'
-# Flyt kort fra Todo til In progress
-gh api -X DELETE "$R/issues/12/labels/status:%20todo"
-gh api $R/issues/12/labels -f 'labels[]=status: in progress'
-# Opret kort
-gh api $R/issues -f title='Titel' -f body='Tekst' -f 'labels[]=competitor' -f 'labels[]=status: backlog'
+# Opret issue (læg det derefter på tavlen med projects_write)
+gh api $R/issues -f title='Titel' -f body='Tekst' -f 'labels[]=competitor' --jq .number
 # Skriv kommentar
 gh api $R/issues/12/comments -f body='Tekst'
 # Kort opdateret de seneste 7 dage

@@ -44,4 +44,4 @@ Gå kilderne igennem i rækkefølge. Stop, når du har screenet ca. 15 nye virks
    **<Virksomhed>** (<score>/10) – <website>
    <begrundelse i én til to sætninger>
    ```
-3. Flyt kortet til `status: feedback`.
+3. Flyt kortet til `Feedback`.

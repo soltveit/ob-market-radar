@@ -36,4 +36,4 @@ Saml al feedback fra Søren: kommentarer, 👍 og 👎. Kig efter:
    - Beskrivelse: én sektion pr. ændring med **Feedback** (citat og link til issue), **Mønster** og **Ændring**.
 4. Er der intet mønster i ugens feedback, så opret ingen PR. Skriv i stedet en kort kommentar på kortet.
 
-Har orkestratoren givet dig et `improvement`-kort fra Todo, så lav det, kortet beder om, som PR på samme måde. Link PR'en i en kommentar, og flyt kortet til `status: feedback`.
+Har orkestratoren givet dig et `improvement`-kort fra Todo, så lav det, kortet beder om, som PR på samme måde. Link PR'en i en kommentar, og flyt kortet til `Feedback`.
