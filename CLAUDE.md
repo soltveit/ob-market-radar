@@ -39,7 +39,7 @@ Opgaver er GitHub issues i `soltveit/ob-market-radar`. De ligger på tavlen **Ar
 | `Feedback` | Venter på Sørens feedback | Søren, til Done |
 | `Done` | Afsluttet | Ingen |
 
-Tavlen styres med connectoren **GitHub MCP Server** (værktøjerne `projects_list` og `projects_write`), se afsnittet GitHub og git nedenfor. Angiv altid `owner: "soltveit"`, `owner_type: "user"` og `project_number: 3`.
+Tavlen styres med connectoren **GitHub MCP Server Projects** (værktøjerne `projects_list` og `projects_write`), se afsnittet GitHub og git nedenfor. Angiv altid `owner: "soltveit"`, `owner_type: "user"` og `project_number: 3`.
 
 - **Læs kort i en kolonne:** `projects_list` med `method: "list_project_items"`, `query: "status:Todo is:issue state:open"` (for In Progress: `status:"In Progress"`) og `field_names: ["Status", "Labels"]`. Følg `pageInfo` til sidste side.
 - **Læg et nyt issue på tavlen:** opret issuet med connectoren, og kald derefter `projects_write` med `method: "add_project_item"`, `item_owner: "soltveit"`, `item_repo: "ob-market-radar"`, `item_type: "issue"` og `issue_number`. Sæt derefter dets kolonne.
@@ -52,7 +52,10 @@ Tavlen styres med connectoren **GitHub MCP Server** (værktøjerne `projects_lis
 
 ## GitHub og git
 
-Al kontakt med GitHub går gennem connectoren **GitHub MCP Server** (`https://api.githubcopilot.com/mcp/`): issues, kommentarer, labels, pull requests og tavlen. Brug ikke `gh`, `curl` eller andre kald til GitHubs API.
+Al kontakt med GitHub går gennem to connectorer. Brug ikke `gh`, `curl` eller andre kald til GitHubs API.
+
+- **GitHub MCP Server** (`https://api.githubcopilot.com/mcp/`): issues, kommentarer, labels og pull requests
+- **GitHub MCP Server Projects** (`https://api.githubcopilot.com/mcp/x/projects`): tavlen
 
 | Opgave | Sådan |
 | --- | --- |
@@ -61,9 +64,9 @@ Al kontakt med GitHub går gennem connectoren **GitHub MCP Server** (`https://ap
 | Skrive en kommentar | f.eks. `add_issue_comment` |
 | Finde issues og PR'er | f.eks. `list_issues`, `search_issues` og `list_pull_requests` med `owner: "soltveit"` og `repo: "ob-market-radar"` |
 | Oprette en PR | push branchen med `git`, opret PR'en med f.eks. `create_pull_request`, og sæt label `improvement` |
-| Tavlen | `projects_list` og `projects_write` (se ovenfor) |
+| Tavlen | `projects_list` og `projects_write` fra GitHub MCP Server Projects (se ovenfor) |
 
-Brug de værktøjer, connectoren faktisk tilbyder. Navnene ovenfor er eksempler. Virker connectoren ikke, så stop og skriv det i opsummeringen.
+Brug de værktøjer, connectorerne faktisk tilbyder. Navnene ovenfor er eksempler. Virker en connector ikke, så stop og skriv det i opsummeringen.
 
 Filer i repoet (`wiki/`, `reports/`, agentfiler) læses og skrives lokalt og gemmes med `git`:
 
