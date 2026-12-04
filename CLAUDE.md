@@ -29,7 +29,7 @@ Læs altid `wiki/company-handbook/company.md` før en opgave.
 
 ## Opgaver og tavlen
 
-Opgaver er GitHub issues i `soltveit/ob-market-radar`. De vises på GitHub Project-tavlen. Hver kolonne svarer til en status-label:
+Opgaver er GitHub issues i `soltveit/ob-market-radar`. Der er ingen tavle. Et issues status er en label, og hver status svarer til en kolonne:
 
 | Kolonne | Label |
 | --- | --- |
@@ -39,8 +39,8 @@ Opgaver er GitHub issues i `soltveit/ob-market-radar`. De vises på GitHub Proje
 | Feedback | `status: feedback` |
 | Done | `status: done` |
 
-- **Flyt et kort** ved at skifte status-label. Fjern den gamle status-label, og tilføj den nye. Et issue har altid præcis én status-label. GitHub Action'en `board.yml` flytter så kortet på tavlen.
-- **Læs aldrig tavlen direkte.** Status-labels er spejlet af tavlen.
+- **Flyt et kort** ved at skifte status-label. Fjern den gamle status-label, og tilføj den nye. Et issue har altid præcis én status-label.
+- **Done:** Når Søren sætter `status: done`, lukker han også issuet. Agenter lukker aldrig issues.
 - **Emne-labels:** `competitor` (konkurrenter), `prospect` (mulige kunder) og `improvement` (forbedringer af systemet). Hvert issue har én emne-label.
 - **Resultater** skrives som kommentar på issuet. Varig viden gemmes i `wiki/` og rapporter i `reports/`, med link i kommentaren.
 - **Nye idéer**, som en agent finder undervejs, oprettes som nyt issue med `status: backlog`. Kun Søren flytter kort fra Backlog til Todo og fra Feedback til Done.
