@@ -15,7 +15,7 @@ Prisen afhænger af volumen, dvs. antal konti og betalinger pr. måned. Siden fo
 
 ## Onboarding
 
-Man kan oprette en konto og teste i både mock- og produktionsmiljø med det samme. Før appen kan gå live, skal der underskrives en kontrakt og gennemføres en KYB-proces.
+Man kan oprette en konto og teste i både mock- og produktionsmiljø med det samme. Før appen kan gå live, skal der underskrives en kontrakt og gennemføres en KYB-proces. Alle kan bygge en "restricted application" på egne bankkonti til personlig brug. Siden november 2026 får de kun support fra en AI-assistent ([changelog](https://enablebanking.com/blog/2026/16/11/changelog-october-2026-675wa)).
 
 ## Sammenlignet med Artamis
 
@@ -27,6 +27,9 @@ Man kan oprette en konto og teste i både mock- og produktionsmiljø med det sam
 
 | Dato | Nyhed | Kilde |
 | --- | --- | --- |
+| 2026-11-13 | Personlige "restricted applications" (egne bankkonti) har nu kun support fra en AI-assistent. Firmaer i trial/evaluering får stadig menneskelig support. Nye nordiske integrationer: Sparebanken Norge (NO), re:member (DK, NO, SE), PlusGuldkort (DK) og flere svenske Mastercard-kort | [Changelog oktober 2026](https://enablebanking.com/blog/2026/16/11/changelog-october-2026-675wa) |
+| 2026-10-21 | Svensk fintech Finton (privatøkonomi-indsigt) lancerer på Enable Banking | [Open Banking Expo](https://www.openbankingexpo.com/news/finton-builds-financial-intelligence-on-enable-bankings-open-banking-infrastructure/) |
+| 2026-10-06 | BankID-fix for Swedbank (SE), instant SEPA for Nordea (FI) | [Changelog](https://enablebanking.com/blog/tag/Changelog) |
 | 2026-04 | Indfører "Get a Quote"-formular i stedet for offentlige priser | [Changelog marts 2026](https://enablebanking.com/blog/2026/04/08/enable-banking-changelogmarch-2026) |
 
 ## Kilder
