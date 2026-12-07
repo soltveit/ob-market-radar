@@ -4,7 +4,7 @@
 - **Hovedkontor:** Stockholm, Sverige
 - **Ejer:** Visa
 - **Licens:** AIS og PIS i EØS under det svenske Finansinspektionen
-- **Sidst opdateret:** 2026-12-04
+- **Sidst opdateret:** 2026-12-07
 
 ## Produkt
 

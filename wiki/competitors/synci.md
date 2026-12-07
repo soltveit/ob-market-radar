@@ -4,7 +4,7 @@
 - **Hovedkontor:** Bergen, Norge. Juridisk enhed: "Tonning, doing business as Synci", org.nr. 930076066
 - **Licens:** ukendt. Bankdata hentes via GoCardless (Europa), Akahu (New Zealand) og SnapTrade (mæglere og krypto)
 - **Rolle for Artamis:** lille, direkte konkurrent om indie-developers og tidlige startups. Også mulig kunde (se [analysen](../../reports/analyses/2026-12-04-synci-profil.md))
-- **Sidst opdateret:** 2026-12-04
+- **Sidst opdateret:** 2026-12-07
 
 ## Produkt
 

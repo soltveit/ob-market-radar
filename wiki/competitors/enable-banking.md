@@ -3,7 +3,7 @@
 - **Website:** https://enablebanking.com
 - **Hovedkontor:** Espoo, Finland
 - **Licens:** AISP under det finske finanstilsyn (FIN-FSA)
-- **Sidst opdateret:** 2026-12-04
+- **Sidst opdateret:** 2026-12-07
 
 ## Produkt
 

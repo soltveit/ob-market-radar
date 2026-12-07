@@ -3,7 +3,7 @@
 - **Website:** https://www.saltedge.com
 - **Hovedkontor:** uklart (Spanien, Canada eller UK afhængigt af kilde). Stiftet 2013. CEO Garri Galanter.
 - **Licens:** AISP under PSD2. FCA-registreret i UK (FRN 822499).
-- **Sidst opdateret:** 2026-12-04
+- **Sidst opdateret:** 2026-12-07
 - **Analyse:** [reports/analyses/2026-12-04-salt-edge-profil.md](../../reports/analyses/2026-12-04-salt-edge-profil.md)
 
 ## Produkt

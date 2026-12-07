@@ -3,7 +3,7 @@
 - **Website:** https://www.yapily.com
 - **Hovedkontor:** London, UK
 - **Stifter og CEO:** Stefano Vaccino
-- **Sidst opdateret:** 2026-12-04
+- **Sidst opdateret:** 2026-12-07
 
 ## Produkt
 
@@ -32,7 +32,7 @@ Skal undersøges.
 | 2026-09 | Partnerskab med Mifundo om kreditvurdering på tværs af landegrænser | [FF News](https://ffnews.com/companies/yapily) |
 | 2026-07 | Leverer kontoverifikation til Google Cloud-kunder i 11 europæiske markeder | [Open Banking Expo](https://www.openbankingexpo.com/news/yapily-provides-bank-account-verification-to-google-cloud-customers-in-europe/) |
 
-Opkøbet af finAPI fra SCHUFA er nævnt i flere kilder ([TechCrunch](https://techcrunch.com/?p=2313889)). Datoen og status skal bekræftes.
+Yapily annoncerede opkøb af finAPI fra SCHUFA den 2022-05-09 ([TechCrunch](https://techcrunch.com/2022/05/09/yapily-to-acquire-finapi-in-open-banking-consolidation-move/)). Senere solgte SCHUFA i stedet 75 % af finAPI til Fabrick ([Finextra](https://www.finextra.com/newsarticle/44185/fabrick-continues-open-finance-consolidation-strategy-with-acquisition-of-finapi), dato ukendt). Yapily-opkøbet blev altså ikke gennemført i den form. Årsag: skal undersøges.
 
 ## Kilder
 

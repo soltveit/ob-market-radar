@@ -5,7 +5,7 @@
 - **Licens:** ukendt. Bankdata hentes via andre aggregatorer (GoCardless, MX, Finicity, SnapTrade, Pluggy, Akahu)
 - **Founder:** Amr Awad
 - **Rolle for Artamis:** primært mulig kunde, sekundært en lille, indirekte konkurrent (se [analysen](../../reports/analyses/2026-12-04-lunch-flow-konkurrent-eller-kunde.md))
-- **Sidst opdateret:** 2026-12-04
+- **Sidst opdateret:** 2026-12-07
 
 ## Produkt
 
