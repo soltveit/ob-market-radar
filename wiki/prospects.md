@@ -4,6 +4,13 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-07 | Finton | https://finton.app | 9 | [finton.md](prospects/finton.md) |
+| 2026-12-07 | SyncBank | https://syncbank.app | 9 | [syncbank.md](prospects/syncbank.md) |
+| 2026-12-07 | Findex | https://myfindex.com | 8 | [findex.md](prospects/findex.md) |
+| 2026-12-07 | NoCFO | https://nocfo.io | 8 | [nocfo.md](prospects/nocfo.md) |
+| 2026-12-07 | Fimento | https://fimento.com | 7 | [fimento.md](prospects/fimento.md) |
+| 2026-12-07 | Neumetria | https://neumetria.com | 7 | [neumetria.md](prospects/neumetria.md) |
+| 2026-12-07 | Mifundo | https://mifundo.com | 7 | [mifundo.md](prospects/mifundo.md) |
 | 2026-12-04 | Numina | https://numina.app | 10 | [numina.md](prospects/numina.md) |
 | 2026-12-04 | Crispa | https://crispa.ai | 9 | [crispa.md](prospects/crispa.md) |
 | 2026-12-04 | ARKAD Wallet | https://arkadwallet.com | 9 | [arkad-wallet.md](prospects/arkad-wallet.md) |
