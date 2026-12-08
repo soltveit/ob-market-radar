@@ -4,6 +4,12 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-08 | Talvo | https://talvo.eu | 9 | [talvo.md](prospects/talvo.md) |
+| 2026-12-08 | Groworth | https://groworth.xyz/en | 9 | [groworth.md](prospects/groworth.md) |
+| 2026-12-08 | Horde | https://horde.no | 8 | [horde.md](prospects/horde.md) |
+| 2026-12-08 | Fenerum | https://www.fenerum.com | 8 | [fenerum.md](prospects/fenerum.md) |
+| 2026-12-08 | Xpektor | https://www.xpektor.se | 7 | [xpektor.md](prospects/xpektor.md) |
+| 2026-12-08 | Rentdesk | https://www.rentdesk.dk | 7 | [rentdesk.md](prospects/rentdesk.md) |
 | 2026-12-07 | Finton | https://finton.app | 9 | [finton.md](prospects/finton.md) |
 | 2026-12-07 | SyncBank | https://syncbank.app | 9 | [syncbank.md](prospects/syncbank.md) |
 | 2026-12-07 | Findex | https://myfindex.com | 8 | [findex.md](prospects/findex.md) |
