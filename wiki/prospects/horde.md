@@ -14,7 +14,7 @@ Kontooverblik er en central funktion. Kontodata hentes i dag via Mastercard Open
 
 AIS 3 (kontodata er kernen i overblikket), branche 2 (privatøkonomi og lån), størrelse 1 (11–50), bygger 1 (eget team med CTO, men etableret siden 2018 og på en enterprise-løsning), marked 1 (Norge) = 8.
 
-Bemærk: bruger allerede Mastercard/Aiia og har selv licens som betalingsforetak.
+Bemærk: bruger allerede Mastercard/Aiia og har selv licens som betalingsforetak. Mastercard Open Banking er Artamis' leverandør, ikke en konkurrent (se [partnerprofil](../partners/mastercard-open-banking.md)). Om Artamis kan give bredere dækning (opsparings-, BSU- og kreditkortkonti) end Horde får i dag: skal undersøges.
 
 ## Kilde
 
