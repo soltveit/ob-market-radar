@@ -4,6 +4,7 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-09 | Igdrasil | https://igdrasil.se/en/ | 9 | [igdrasil.md](prospects/igdrasil.md) |
 | 2026-12-09 | Payfriend.io | https://payfriend.io | 9 | [payfriend.md](prospects/payfriend.md) |
 | 2026-12-09 | Finlayer | https://finlayer.io/ro/ | 9 | [finlayer.md](prospects/finlayer.md) |
 | 2026-12-09 | Sanna | https://www.sanna.it.com/en/ | 8 | [sanna.md](prospects/sanna.md) |
