@@ -4,6 +4,10 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-09 | Payfriend.io | https://payfriend.io | 9 | [payfriend.md](prospects/payfriend.md) |
+| 2026-12-09 | Finlayer | https://finlayer.io/ro/ | 9 | [finlayer.md](prospects/finlayer.md) |
+| 2026-12-09 | Sanna | https://www.sanna.it.com/en/ | 8 | [sanna.md](prospects/sanna.md) |
+| 2026-12-09 | Bankfeed (Softera) | https://bankfeed.com | 7 | [bankfeed.md](prospects/bankfeed.md) |
 | 2026-12-08 | Talvo | https://talvo.eu | 9 | [talvo.md](prospects/talvo.md) |
 | 2026-12-08 | Groworth | https://groworth.xyz/en | 9 | [groworth.md](prospects/groworth.md) |
 | 2026-12-08 | Horde | https://horde.no | 8 | [horde.md](prospects/horde.md) |
