@@ -4,6 +4,10 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-11 | Trya | skal undersøges | 10 | [trya.md](prospects/trya.md) |
+| 2026-12-11 | Syllogic | https://syllogic.ai | 9 | [syllogic.md](prospects/syllogic.md) |
+| 2026-12-11 | Kontolink | https://kontolink.com | 8 | [kontolink.md](prospects/kontolink.md) |
+| 2026-12-11 | Privat Økonomi | https://privat-økonomi.dk | 7 | [privat-okonomi.md](prospects/privat-okonomi.md) |
 | 2026-12-10 | Zlantar | https://zlantar.se | 9 | [zlantar.md](prospects/zlantar.md) |
 | 2026-12-10 | Goscore | https://goscore.me | 8 | [goscore.md](prospects/goscore.md) |
 | 2026-12-09 | Igdrasil | https://igdrasil.se/en/ | 9 | [igdrasil.md](prospects/igdrasil.md) |
