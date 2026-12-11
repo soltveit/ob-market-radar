@@ -14,6 +14,8 @@ Produktet starter i banktransaktionerne. Kontolink henter dem via API fra alle d
 
 AIS 3 (bankdata er kernen), branche 2 (bogføring), størrelse 1 (11–50), bygger 1 (eget produkt siden 2018 med eksisterende bankintegration), marked 1 (Danmark) = 8.
 
+Bemærk: hvis Kontolink bruger Mastercard Open Banking, får de data fra samme leverandør som Artamis (se [partnerprofil](../partners/mastercard-open-banking.md)). Argumentet for Artamis er så onboarding, pris og nordisk ekspansion, ikke nødvendigvis bedre bankdækning. Samme situation som [Horde](horde.md).
+
 ## Kilde
 
 - Fundet på The Hub: https://thehub.io/startups/kontolink (2026-12-11)
