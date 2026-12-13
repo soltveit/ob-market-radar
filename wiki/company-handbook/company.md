@@ -18,6 +18,11 @@ Vi sælger til developers og startups, der bygger finansielle systemer og apps, 
 1. **Primært:** Danmark og resten af Norden (Sverige, Norge, Finland, Island).
 2. **Derefter:** resten af EU.
 
+## Leverandør
+
+- **Mastercard Open Banking (Aiia, tidligere Nordic API Gateway)** er Artamis' leverandør af bankforbindelser. Den er ikke en konkurrent (Søren, [#13](https://github.com/soltveit/ob-market-radar/issues/13), 2026-12-09).
+- Hvilket produkt Artamis bruger (Aiia Enterprise eller Aiia Data) og hvilke lande og banker det dækker: ukendt. Se `wiki/partners/mastercard-open-banking.md`.
+
 ## Hvad gør os anderledes
 
 Vi vil være den foretrukne AIS-udbyder for developers og startups:
