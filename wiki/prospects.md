@@ -4,6 +4,13 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-14 | PaiDate | https://paidate.dk | 9 | [paidate.md](prospects/paidate.md) |
+| 2026-12-14 | Zimble | https://zimble.dk | 9 | [zimble.md](prospects/zimble.md) |
+| 2026-12-14 | moneyCapp | https://moneycapp.com | 8 | [moneycapp.md](prospects/moneycapp.md) |
+| 2026-12-14 | Bilance | https://bilanceapp.com | 8 | [bilance.md](prospects/bilance.md) |
+| 2026-12-14 | Lumion | https://lumion.se | 8 | [lumion.md](prospects/lumion.md) |
+| 2026-12-14 | Visbok | https://visbok.se | 7 | [visbok.md](prospects/visbok.md) |
+| 2026-12-14 | Lendino | https://www.lendino.dk | 7 | [lendino.md](prospects/lendino.md) |
 | 2026-12-11 | Trya | skal undersøges | 10 | [trya.md](prospects/trya.md) |
 | 2026-12-11 | Syllogic | https://syllogic.ai | 9 | [syllogic.md](prospects/syllogic.md) |
 | 2026-12-11 | Kontolink | https://kontolink.com | 8 | [kontolink.md](prospects/kontolink.md) |
