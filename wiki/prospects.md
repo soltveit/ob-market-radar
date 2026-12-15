@@ -4,6 +4,10 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-15 | Balance (YC W26) | https://getbalance.ai | 8 | [balance.md](prospects/balance.md) |
+| 2026-12-15 | re:cap | https://www.re-cap.com | 8 | [re-cap.md](prospects/re-cap.md) |
+| 2026-12-15 | ReAI (Respiro) | https://reai.no | 8 | [reai.md](prospects/reai.md) |
+| 2026-12-15 | Billify | https://thebillify.com | 7 | [billify.md](prospects/billify.md) |
 | 2026-12-14 | PaiDate | https://paidate.dk | 9 | [paidate.md](prospects/paidate.md) |
 | 2026-12-14 | Zimble | https://zimble.dk | 9 | [zimble.md](prospects/zimble.md) |
 | 2026-12-14 | moneyCapp | https://moneycapp.com | 8 | [moneycapp.md](prospects/moneycapp.md) |
