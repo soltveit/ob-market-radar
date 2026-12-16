@@ -4,6 +4,8 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | Dixie | https://dixie.io | 7 | [dixie.md](prospects/dixie.md) |
+| 2026-12-16 | Spiff | https://getspiff.no | 7 | [spiff.md](prospects/spiff.md) |
 | 2026-12-15 | Balance (YC W26) | https://getbalance.ai | 8 | [balance.md](prospects/balance.md) |
 | 2026-12-15 | re:cap | https://www.re-cap.com | 8 | [re-cap.md](prospects/re-cap.md) |
 | 2026-12-15 | ReAI (Respiro) | https://reai.no | 8 | [reai.md](prospects/reai.md) |
