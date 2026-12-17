@@ -4,6 +4,7 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-17 | BreadTech (Bread) | https://breadtech.dk | 8 | [breadtech.md](prospects/breadtech.md) |
 | 2026-12-16 | Dixie | https://dixie.io | 7 | [dixie.md](prospects/dixie.md) |
 | 2026-12-16 | Spiff | https://getspiff.no | 7 | [spiff.md](prospects/spiff.md) |
 | 2026-12-15 | Balance (YC W26) | https://getbalance.ai | 8 | [balance.md](prospects/balance.md) |
