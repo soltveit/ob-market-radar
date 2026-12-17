@@ -3,7 +3,7 @@
 - **Website:** https://enablebanking.com
 - **Hovedkontor:** Espoo, Finland
 - **Licens:** AISP under det finske finanstilsyn (FIN-FSA)
-- **Sidst opdateret:** 2026-12-07
+- **Sidst opdateret:** 2026-12-17
 
 ## Produkt
 
@@ -27,6 +27,7 @@ Man kan oprette en konto og teste i både mock- og produktionsmiljø med det sam
 
 | Dato | Nyhed | Kilde |
 | --- | --- | --- |
+| 2026-12-10 | Changelog november 2026: nyt felt `transactions_extended_history`, hvor man vælger, om brugeren skal igennem ekstra godkendelse for historik ældre end 90 dage (false = kun 90 dage hos visse banker). Nordfyns Bank (DK) fjernet, da banken har lukket sit PSD2-API efter en fusion. BNP Paribas CIB tilføjet (bl.a. SE, DK, NO). Rettelser for DNB, Nordea, Handelsbanken, SEB, Svea, Swedbank, Sparebanken Norge, Sparebanken Vest, Skudenes & Aakra og Bulder. Ingen ændringer i priser eller onboarding | [Changelog november 2026](https://enablebanking.com/blog/2026/10/12/changelog-november-2026) |
 | 2026-11-13 | Personlige "restricted applications" (egne bankkonti) har nu kun support fra en AI-assistent. Firmaer i trial/evaluering får stadig menneskelig support. Nye nordiske integrationer: Sparebanken Norge (NO), re:member (DK, NO, SE), PlusGuldkort (DK) og flere svenske Mastercard-kort | [Changelog oktober 2026](https://enablebanking.com/blog/2026/16/11/changelog-october-2026-675wa) |
 | 2026-10-21 | Svensk fintech Finton (privatøkonomi-indsigt) lancerer på Enable Banking | [Open Banking Expo](https://www.openbankingexpo.com/news/finton-builds-financial-intelligence-on-enable-bankings-open-banking-infrastructure/) |
 | 2026-10-06 | BankID-fix for Swedbank (SE), instant SEPA for Nordea (FI) | [Changelog](https://enablebanking.com/blog/tag/Changelog) |
