@@ -26,3 +26,4 @@
 - Rapportér kun det, der er nyt siden sidste dato i konkurrentens afsnit "Nyheder".
 - Angiv altid kilde-URL og dato.
 - Sider, der kræver login, bruges ikke.
+- Virksomheder i `wiki/partners/` er ikke konkurrenter. Mastercard Open Banking (Aiia, tidligere Nordic API Gateway) er Artamis' leverandør og overvåges ikke.
