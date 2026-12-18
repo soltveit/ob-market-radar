@@ -6,7 +6,8 @@
 - **Licens:** FCA (GoCardless) og PSD2 AISP under FCMC, Letland (Nordigen) ifølge [Open Banking Tracker](https://openbankingtracker.com/api-aggregators/gocardless/vs/nordigen) (gemt kopi 2026-10-30)
 - **Status:** **lukket for nye kunder siden juli 2025.** Eksisterende kunder kører videre, men der er ingen offentlig slutdato
 - **Rolle for Artamis:** ikke en aktiv konkurrent om nye kunder. Datakilde for Synci og Lunch Flow. Kunderne på GoCardless kan blive Artamis-kunder, når de migrerer (se [analysen](../../reports/analyses/2026-12-09-gocardless-konkurrent-eller-ej.md))
-- **Sidst opdateret:** 2026-12-09
+- **Kendte kunder i wiki'en:** [Synci](synci.md), [Lunch Flow](lunch-flow.md) og prospects [Trya](../prospects/trya.md) (FR), [Bilance](../prospects/bilance.md) (EE) og [re:cap](../prospects/re-cap.md) (DE)
+- **Sidst opdateret:** 2026-12-18
 
 ## Produkt
 
