@@ -4,6 +4,8 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-18 | GetBeel | https://getbeel.com | 8 | [getbeel.md](prospects/getbeel.md) |
+| 2026-12-18 | Spendee | https://www.spendee.com | 8 | [spendee.md](prospects/spendee.md) |
 | 2026-12-17 | BreadTech (Bread) | https://breadtech.dk | 8 | [breadtech.md](prospects/breadtech.md) |
 | 2026-12-16 | Dixie | https://dixie.io | 7 | [dixie.md](prospects/dixie.md) |
 | 2026-12-16 | Spiff | https://getspiff.no | 7 | [spiff.md](prospects/spiff.md) |
