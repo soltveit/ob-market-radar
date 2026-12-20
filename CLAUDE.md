@@ -10,6 +10,14 @@ Alle agenter følger reglerne her. Hver agent har desuden sin egen fil i `.claud
 - Skriv kort og konkret: tal, navne, datoer og links frem for adjektiver.
 - Angiv altid kilde-URL og dato for fakta fra nettet. Gæt aldrig. Mangler du en oplysning, så skriv "ukendt" eller "skal undersøges".
 
+## Websider
+
+I de planlagte kørsler afvises WebFetch ofte for URL'er, der ikke er dukket op i en søgning. Gør derfor sådan:
+
+1. Søg først med WebSearch (f.eks. `<navn> changelog` eller `site:<domæne>`), og hent derefter præcis den URL, søgeresultatet viser.
+2. Afvises den, så prøv en anden URL til samme indhold fra søgeresultaterne, f.eks. en featurebase-, docs- eller presseside.
+3. Kan siden stadig ikke hentes, så skriv fundet som "ikke verificeret" og ret ikke wiki'en ud fra det. List de blokerede URL'er samlet i kommentaren under "Begrænsninger".
+
 ## Repo
 
 | Sti | Indhold | Hvem skriver |
