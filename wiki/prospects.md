@@ -4,6 +4,9 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-21 | Cortena | https://www.cortena.ai | 9 | [cortena.md](prospects/cortena.md) |
+| 2026-12-21 | Plinto | https://plinto.ai | 8 | [plinto.md](prospects/plinto.md) |
+| 2026-12-21 | Eagl | https://geteagl.com | 7 | [eagl.md](prospects/eagl.md) |
 | 2026-12-18 | GetBeel | https://getbeel.com | 8 | [getbeel.md](prospects/getbeel.md) |
 | 2026-12-18 | Spendee | https://www.spendee.com | 8 | [spendee.md](prospects/spendee.md) |
 | 2026-12-17 | BreadTech (Bread) | https://breadtech.dk | 8 | [breadtech.md](prospects/breadtech.md) |
