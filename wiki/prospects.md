@@ -4,6 +4,10 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 | Dooer | https://www.dooer.com | 8 | [dooer.md](prospects/dooer.md) |
+| 2026-12-22 | Bigcapital | https://bigcapital.app | 8 | [bigcapital.md](prospects/bigcapital.md) |
+| 2026-12-22 | RegnskapGPT | https://regnskapgpt.no | 7 | [regnskapgpt.md](prospects/regnskapgpt.md) |
+| 2026-12-22 | Capipal | https://capipal.ai | 7 | [capipal.md](prospects/capipal.md) |
 | 2026-12-21 | Cortena | https://www.cortena.ai | 9 | [cortena.md](prospects/cortena.md) |
 | 2026-12-21 | Plinto | https://plinto.ai | 8 | [plinto.md](prospects/plinto.md) |
 | 2026-12-21 | Eagl | https://geteagl.com | 7 | [eagl.md](prospects/eagl.md) |
