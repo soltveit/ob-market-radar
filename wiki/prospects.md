@@ -4,6 +4,8 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-23 | Gokind | https://gokind.co | 8 | [gokind.md](prospects/gokind.md) |
+| 2026-12-23 | Renthia | https://renthia.com | 7 | [renthia.md](prospects/renthia.md) |
 | 2026-12-22 | Dooer | https://www.dooer.com | 8 | [dooer.md](prospects/dooer.md) |
 | 2026-12-22 | Bigcapital | https://bigcapital.app | 8 | [bigcapital.md](prospects/bigcapital.md) |
 | 2026-12-22 | RegnskapGPT | https://regnskapgpt.no | 7 | [regnskapgpt.md](prospects/regnskapgpt.md) |
