@@ -4,6 +4,8 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | Driftio | https://www.driftio.com | 8 | [driftio.md](prospects/driftio.md) |
+| 2026-12-24 | HomeQ | https://www.homeq.se | 7 | [homeq.md](prospects/homeq.md) |
 | 2026-12-23 | Gokind | https://gokind.co | 8 | [gokind.md](prospects/gokind.md) |
 | 2026-12-23 | Renthia | https://renthia.com | 7 | [renthia.md](prospects/renthia.md) |
 | 2026-12-22 | Dooer | https://www.dooer.com | 8 | [dooer.md](prospects/dooer.md) |
