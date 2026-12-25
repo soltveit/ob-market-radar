@@ -4,6 +4,9 @@ Virksomheder med relevans-score 7 eller mere. Hver har sin egen fil i `wiki/pros
 
 | Dato | Virksomhed | Website | Relevans (0–10) | Fil |
 | --- | --- | --- | --- | --- |
+| 2026-12-25 | Cloud Finance | https://www.cloudfinance.it | 8 | [cloud-finance.md](prospects/cloud-finance.md) |
+| 2026-12-25 | Matrikel | https://www.matrikel.io | 8 | [matrikel.md](prospects/matrikel.md) |
+| 2026-12-25 | MyRent | https://myrent.no | 7 | [myrent.md](prospects/myrent.md) |
 | 2026-12-24 | Driftio | https://www.driftio.com | 8 | [driftio.md](prospects/driftio.md) |
 | 2026-12-24 | HomeQ | https://www.homeq.se | 7 | [homeq.md](prospects/homeq.md) |
 | 2026-12-23 | Gokind | https://gokind.co | 8 | [gokind.md](prospects/gokind.md) |
